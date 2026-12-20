@@ -8,6 +8,8 @@ against a plum gradient.
 their prices are invented for this build. There is no shop, no payment step and nothing ships.
 Prices are illustrative and marked as such on the scent pages.
 
+**Live demo:** https://verre-noir-jade.vercel.app
+
 Built by [Ahmed Adel](https://ahmedadel.is-a.dev) ·
 [GitHub](https://github.com/AhmedDula) ·
 [LinkedIn](https://www.linkedin.com/in/ahmed-adel-said)
