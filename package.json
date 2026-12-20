@@ -12,7 +12,7 @@
     "type": "git",
     "url": "git+https://github.com/AhmedDula/verre-noir.git"
   },
-  "homepage": "https://github.com/AhmedDula/verre-noir#readme",
+  "homepage": "https://verre-noir-jade.vercel.app",
   "engines": {
     "node": ">=22"
   },
