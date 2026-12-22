@@ -50,8 +50,8 @@ export default function OpenGraphImage() {
               display: "flex",
               justifyContent: "space-between",
               fontFamily: "monospace",
-              fontSize: 19,
-              letterSpacing: 3,
+              fontSize: 16,
+              letterSpacing: 2,
               textTransform: "uppercase",
               color: "#b3a1a9",
             }}
