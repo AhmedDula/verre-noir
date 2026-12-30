@@ -6,10 +6,13 @@ import type { Metadata } from "next";
  * environment (see .env.example); on Vercel the production URL is used
  * automatically when SITE_URL is not set.
  */
+const configuredUrl = process.env.SITE_URL?.trim();
 const vercelUrl = process.env.VERCEL_PROJECT_PRODUCTION_URL ?? process.env.VERCEL_URL;
 
-export const siteUrl = (process.env.SITE_URL ?? (vercelUrl ? `https://${vercelUrl}` : "https://verre-noir.example")).replace(
-  /\/$/,
+// An empty SITE_URL (a cleared env var) counts as unset, and trailing
+// slashes are stripped so `${siteUrl}/sitemap.xml` never doubles them.
+export const siteUrl = (configuredUrl || (vercelUrl ? `https://${vercelUrl}` : "https://verre-noir.example")).replace(
+  /\/+$/,
   "",
 );
 
